@@ -17,6 +17,8 @@ public class Pickup : MonoBehaviour, Interactable, ISavable {
             GetComponent<BoxCollider2D>().enabled = false;
 
             string playerName = initiator.GetComponent<PlayerController>().PlayerName;
+
+            AudioManager.i.PlaySfx(AudioID.ITEM_OBTAINED, pauseMusic: true);
         
             yield return DialogueManager.Instance.ShowDialogueText($"{playerName} found {item.ItemName}!");
         }

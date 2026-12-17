@@ -21,6 +21,8 @@ public class PokemonGiver : MonoBehaviour, ISavable {
 
         dialogueText = $"{player.PlayerName} received {pokemon.Blueprint.PokemonName}!";
 
+        AudioManager.i.PlaySfx(AudioID.POKEMON_OBTAINED, pauseMusic: true);
+
         yield return DialogueManager.Instance.ShowDialogueText(dialogueText);
     }
 

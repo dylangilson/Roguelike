@@ -2073,6 +2073,10 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: e8e8fd0c3b6fc0a45a764c5fb56c2447, type: 3}
   - id: 1
     clip: {fileID: 8300000, guid: 0b29cecb8cffa744687b40eead2ae6f7, type: 3}
+  - id: 4
+    clip: {fileID: 8300000, guid: 86dfee4504c54bc43a4461d7d7084df9, type: 3}
+  - id: 5
+    clip: {fileID: 8300000, guid: 24e6b9a9fc310394f967c9f85be77113, type: 3}
   musicPlayer: {fileID: 4886062964813694355}
   sfxPlayer: {fileID: 2365712345983585952}
   fadeDuration: 0.75

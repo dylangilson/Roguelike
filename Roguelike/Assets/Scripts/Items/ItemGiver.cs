@@ -22,6 +22,8 @@ public class ItemGiver : MonoBehaviour, ISavable {
             dialogueText = $"{player.PlayerName} received {count} {item.ItemName}s!";
         }
 
+        AudioManager.i.PlaySfx(AudioID.ITEM_OBTAINED, pauseMusic: true);
+
         yield return DialogueManager.Instance.ShowDialogueText(dialogueText);
     }
 
